@@ -4,10 +4,19 @@ go 1.27.3
 
 replace (
 	code.cloudfoundry.org/tlsconfig => code.cloudfoundry.org/tlsconfig v0.77.0
+	github.com/grpc-ecosystem/grpc-gateway/v2 => github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0
 	github.com/moby/moby => github.com/moby/moby v20.10.12+incompatible
 	github.com/vito/go-interact => github.com/vito/go-interact v1.0.0
+	github.com/yuin/goldmark => github.com/yuin/goldmark v1.7.17
+	golang.org/x/crypto => golang.org/x/crypto v0.62.0
+	golang.org/x/mod => golang.org/x/mod v0.44.0
+	golang.org/x/net => golang.org/x/net v0.65.0
+	golang.org/x/sys => golang.org/x/sys v0.51.0
 	golang.org/x/text => golang.org/x/text v0.45.0
+	golang.org/x/tools => golang.org/x/tools v0.54.0
+	google.golang.org/protobuf => google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v2 => gopkg.in/yaml.v2 v2.4.0
+	k8s.io/client-go => k8s.io/client-go v0.37.4
 )
 
 require (
